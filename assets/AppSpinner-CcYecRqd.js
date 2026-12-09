@@ -1,0 +1,1 @@
+import{A as e,T as t,X as n,x as r}from"./vendor-CatZqiQI.js";import{n as i}from"./useSeo-CNp3UgO4.js";var a={class:`spinner`,role:`status`},o=i(t({__name:`AppSpinner`,props:{label:{}},setup(t){return(i,o)=>(e(),r(`p`,a,n(t.label),1))}}),[[`__scopeId`,`data-v-a68185ba`]]);export{o as t};
